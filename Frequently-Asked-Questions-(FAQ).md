@@ -1,3 +1,5 @@
+# Frequently Asked Questions
+
 ## EchoCode is not working.
 Echocode currently only works on WindowsOS machines. If you have a WindowOS and EchoCode is not working, make sure that you have restarted VScode and have Pylint installed.
 
